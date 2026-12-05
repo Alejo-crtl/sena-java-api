@@ -10,12 +10,12 @@ Registro de los commits del repositorio, agrupados por la integración (Pull Req
 | **RF2** | Gestión de aprendices (`/api/aprendices`: listar, consultar, crear, actualizar y eliminar) | [`1209118`](https://github.com/Alejo-crtl/sena-java-api/commit/1209118), [`ff85330`](https://github.com/Alejo-crtl/sena-java-api/commit/ff85330) |
 | **RF3** | Gestión de programas (`/api/programas`: listar, consultar, crear, actualizar y eliminar) | [`1209118`](https://github.com/Alejo-crtl/sena-java-api/commit/1209118), [`ff85330`](https://github.com/Alejo-crtl/sena-java-api/commit/ff85330) |
 | **RF4** | Búsqueda personalizada de aprendices con `@Query` (`GET /api/aprendices/buscar?texto=...`) | [`1209118`](https://github.com/Alejo-crtl/sena-java-api/commit/1209118), [`ff85330`](https://github.com/Alejo-crtl/sena-java-api/commit/ff85330) |
-| **RF5** | Integración con cliente web (`front-end/`) sin errores de CORS | [`ff85330`](https://github.com/Alejo-crtl/sena-java-api/commit/ff85330), integración `front-end/` (Fase 4) |
+| **RF5** | Integración con cliente web (`front-end/`) sin errores de CORS | [`ff85330`](https://github.com/Alejo-crtl/sena-java-api/commit/ff85330), [`4459637`](https://github.com/Alejo-crtl/sena-java-api/commit/4459637) |
 | **RNF1** | Persistencia en PostgreSQL 16 mediante `docker-compose.yml` con volumen persistente | [`234a1bf`](https://github.com/Alejo-crtl/sena-java-api/commit/234a1bf) |
 | **RNF2** | Configuración por variables de entorno en `.env` y plantilla `.env.example` | [`234a1bf`](https://github.com/Alejo-crtl/sena-java-api/commit/234a1bf), [`744c8f2`](https://github.com/Alejo-crtl/sena-java-api/commit/744c8f2) |
 | **RNF3** | `.gitignore` para `.env`, `target/`, `node_modules/` y temporales del IDE | [`234a1bf`](https://github.com/Alejo-crtl/sena-java-api/commit/234a1bf) |
 | **RNF4** | Manejo de errores, códigos HTTP estándar (`200`, `201`, `204`, `400`, `404`, `500`) y respuestas claras | [`744c8f2`](https://github.com/Alejo-crtl/sena-java-api/commit/744c8f2), [`ff85330`](https://github.com/Alejo-crtl/sena-java-api/commit/ff85330) |
-| **RNF5** | Documentación del repositorio (`README.md`, `CONTRIBUTING.md`, `docs/COMMITS.md`, `CHANGELOG.md`) y evidencias en `docs/evidencias/` | [`a88b765`](https://github.com/Alejo-crtl/sena-java-api/commit/a88b765), [`f6f5c3f`](https://github.com/Alejo-crtl/sena-java-api/commit/f6f5c3f), [`8d29c53`](https://github.com/Alejo-crtl/sena-java-api/commit/8d29c53), [`b867a5d`](https://github.com/Alejo-crtl/sena-java-api/commit/b867a5d), [`229ea85`](https://github.com/Alejo-crtl/sena-java-api/commit/229ea85) |
+| **RNF5** | Documentación del repositorio (`README.md`, `CONTRIBUTING.md`, `docs/COMMITS.md`, `CHANGELOG.md`) y evidencias en `docs/evidencias/` | [`a88b765`](https://github.com/Alejo-crtl/sena-java-api/commit/a88b765), [`f6f5c3f`](https://github.com/Alejo-crtl/sena-java-api/commit/f6f5c3f), [`8d29c53`](https://github.com/Alejo-crtl/sena-java-api/commit/8d29c53), [`b867a5d`](https://github.com/Alejo-crtl/sena-java-api/commit/b867a5d), [`229ea85`](https://github.com/Alejo-crtl/sena-java-api/commit/229ea85), [`1decaa1`](https://github.com/Alejo-crtl/sena-java-api/commit/1decaa1) |
 
 ## [1.0.0] — Aplicación por Capas (Cliente Web + Spring Boot MVC + PostgreSQL)
 
@@ -40,7 +40,11 @@ Migración de `practica_peticiones` (`json-server`) hacia una arquitectura por c
 - [`ff85330`](https://github.com/Alejo-crtl/sena-java-api/commit/ff85330) feat(controller): implementar servicios y endpoints crud con cors — **RF2, RF3, RF4, RF5, RNF4**
 - [`229ea85`](https://github.com/Alejo-crtl/sena-java-api/commit/229ea85) docs: agregar evidencia de crud y busqueda personalizada con query — **RNF5**
 
-### Fase 4 — Integración del Cliente Web (`front-end/`), evidencias y cierre
+### Fase 4 — Integración del Cliente Web (`front-end/`), evidencias y cierre ([#9](https://github.com/Alejo-crtl/sena-java-api/pull/9), [#10](https://github.com/Alejo-crtl/sena-java-api/pull/10), [#11](https://github.com/Alejo-crtl/sena-java-api/pull/11))
 
-- `feat(front-end): conectar cliente web a endpoints de spring boot y busqueda query` — **RF5, RNF4**
-- `docs: agregar evidencias de front-end, persistencia postgresql y cierre de changelog` — **RNF5**
+- [`4459637`](https://github.com/Alejo-crtl/sena-java-api/commit/4459637) feat(front-end): conectar cliente web a endpoints de spring boot y busqueda query — **RF5, RNF4**
+- [`1decaa1`](https://github.com/Alejo-crtl/sena-java-api/commit/1decaa1) docs: agregar evidencias de front-end, persistencia postgresql y cierre de changelog — **RNF5**
+
+### Validación de rendimiento — Pruebas de estrés concurrentes
+
+- `docs: agregar evidencia de pruebas de estres y enlaces de cierre` (`docs/evidencias/05-pruebas-estres.png`) — **RNF4, RNF5**
