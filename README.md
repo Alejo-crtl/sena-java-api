@@ -250,6 +250,7 @@ curl.exe http://localhost:8080/api/programas
   - [02-crud-programas-aprendices-query.png](docs/evidencias/02-crud-programas-aprendices-query.png) — Creación de programas y aprendices, listado y búsqueda personalizada `@Query` (`GET /api/aprendices/buscar?texto=...`).
   - [03-frontend-crud-busqueda.png](docs/evidencias/03-frontend-crud-busqueda.png) — Cliente web `front-end/` conectado a `http://localhost:8080/api/aprendices` sin errores de CORS, creación y búsqueda en vivo.
   - [04-postgresql-persistencia.png](docs/evidencias/04-postgresql-persistencia.png) — Consulta directa en PostgreSQL confirmando la persistencia de `aprendices` y `programas`.
+  - [05-pruebas-estres.png](docs/evidencias/05-pruebas-estres.png) — Pruebas de estrés concurrentes (20 hilos, 700 escenarios / 800 peticiones HTTP, 0 errores) sobre `/health`, `/api/aprendices`, `/api/aprendices/buscar` y ciclos `POST+DELETE`.
 - Flujo de ramas (`dev` → `qa` → `main`) y guía de colaboración: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Convenciones de commits y publicación: [docs/COMMITS.md](docs/COMMITS.md)
 - Historial de cambios y cobertura de requerimientos: [CHANGELOG.md](CHANGELOG.md)
