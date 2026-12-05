@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres_sena_java_api
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    volumes:
+      - postgres_sena_java_api_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_sena_java_api_data:
